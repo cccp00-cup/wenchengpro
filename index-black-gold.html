@@ -1,0 +1,1763 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>汶城中学 - 山东省泰安市新泰市公立完全中学</title>
+    <meta name="description" content="汶城中学创建于1949年，是山东省规范化学校、省级地震科普示范学校，培养了众多优秀人才。">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome -->
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0a0a0a',
+                        secondary: '#1a1a1a',
+                        accent: '#d4af37',
+                        light: '#f5f5f5',
+                        dark: '#050505',
+                        gold: '#b8860b',
+                        'gold-light': '#d4af37',
+                        'gold-dark': '#8b6914',
+                    },
+                    fontFamily: {
+                        sans: ['Noto Sans SC', 'sans-serif'],
+                        serif: ['Noto Serif SC', 'serif'],
+                    },
+                },
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .text-shadow {
+                text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+            }
+            .text-shadow-gold {
+                text-shadow: 0 0 10px rgba(212, 175, 55, 0.5);
+            }
+            .transition-transform {
+                transition-property: transform;
+                transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+                transition-duration: 300ms;
+            }
+            .hover-scale {
+                @apply hover:scale-105 transition-transform;
+            }
+            .news-card {
+                @apply bg-secondary rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow;
+            }
+            .section-title {
+                @apply text-3xl md:text-4xl font-bold text-accent mb-4 font-serif;
+            }
+            .section-subtitle {
+                @apply text-gray-400 mb-8 max-w-3xl mx-auto;
+            }
+            .university-card {
+                @apply bg-secondary rounded-lg shadow-md p-6 hover:shadow-lg transition-shadow border-l-4 border-accent;
+            }
+            .hero-overlay {
+                background: linear-gradient(to right, rgba(10, 10, 10, 0.95), rgba(26, 26, 26, 0.9));
+            }
+            .vintage-border {
+                border: 1px solid rgba(212, 175, 55, 0.3);
+                box-shadow: 0 0 20px rgba(212, 175, 55, 0.1);
+            }
+            .vintage-border:hover {
+                box-shadow: 0 0 30px rgba(212, 175, 55, 0.2);
+                border-color: rgba(212, 175, 55, 0.5);
+            }
+            .vintage-divider {
+                height: 1px;
+                background: linear-gradient(to right, transparent, rgba(212, 175, 55, 0.5), transparent);
+            }
+            .vintage-button {
+                @apply bg-gradient-to-r from-accent to-gold text-primary font-medium py-3 px-10 rounded-lg transition-all inline-block border border-gold-dark shadow-md hover:shadow-lg hover:from-gold-light hover:to-accent transform hover:-translate-y-1;
+            }
+            .vintage-button-outline {
+                @apply bg-transparent hover:bg-accent/10 text-accent font-medium py-3 px-10 rounded-lg transition-all inline-block border border-accent/50 shadow-md hover:shadow-lg hover:border-accent transform hover:-translate-y-1;
+            }
+            .gold-gradient {
+                background: linear-gradient(135deg, #d4af37 0%, #b8860b 50%, #d4af37 100%);
+            }
+            .gold-text {
+                background: linear-gradient(135deg, #d4af37 0%, #b8860b 50%, #d4af37 100%);
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+                background-clip: text;
+            }
+            .bg-texture {
+                background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23d4af37' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            }
+            .card-hover {
+                @apply transition-all duration-300 hover:shadow-xl hover:-translate-y-2;
+            }
+            .nav-link {
+                @apply relative hover:text-accent transition-colors font-medium;
+            }
+            .nav-link::after {
+                content: '';
+                position: absolute;
+                width: 0;
+                height: 2px;
+                bottom: -2px;
+                left: 0;
+                background-color: #d4af37;
+                transition: width 0.3s ease;
+            }
+            .nav-link:hover::after {
+                width: 100%;
+            }
+            .animate-fade-in {
+                animation: fadeIn 0.8s ease-in-out;
+            }
+            .animate-slide-up {
+                animation: slideUp 0.8s ease-out;
+            }
+            .animate-slide-in-left {
+                animation: slideInLeft 0.8s ease-out;
+            }
+            .animate-slide-in-right {
+                animation: slideInRight 0.8s ease-out;
+            }
+            .animate-pulse-gold {
+                animation: pulseGold 2s ease-in-out infinite;
+            }
+            .scroll-reveal {
+                opacity: 0;
+                transform: translateY(30px);
+                transition: all 0.8s ease;
+            }
+            .scroll-reveal.active {
+                opacity: 1;
+                transform: translateY(0);
+            }
+            .parallax-bg {
+                background-attachment: fixed;
+                background-position: center;
+                background-repeat: no-repeat;
+                background-size: cover;
+            }
+            .3d-card {
+                transform-style: preserve-3d;
+                transition: transform 0.6s ease;
+            }
+            .3d-card:hover {
+                transform: perspective(1000px) rotateY(5deg) rotateX(5deg) translateY(-10px);
+            }
+            @keyframes fadeIn {
+                from { opacity: 0; }
+                to { opacity: 1; }
+            }
+            @keyframes slideUp {
+                from { transform: translateY(50px); opacity: 0; }
+                to { transform: translateY(0); opacity: 1; }
+            }
+            @keyframes slideInLeft {
+                from { transform: translateX(-50px); opacity: 0; }
+                to { transform: translateX(0); opacity: 1; }
+            }
+            @keyframes slideInRight {
+                from { transform: translateX(50px); opacity: 0; }
+                to { transform: translateX(0); opacity: 1; }
+            }
+            @keyframes pulseGold {
+                0%, 100% { box-shadow: 0 0 20px rgba(212, 175, 55, 0.3); }
+                50% { box-shadow: 0 0 30px rgba(212, 175, 55, 0.6); }
+            }
+            @keyframes float {
+                0%, 100% { transform: translateY(0px); }
+                50% { transform: translateY(-10px); }
+            }
+            .animate-float {
+                animation: float 6s ease-in-out infinite;
+            }
+            .animate-float-delay-1 {
+                animation: float 6s ease-in-out infinite 1s;
+            }
+            .animate-float-delay-2 {
+                animation: float 6s ease-in-out infinite 2s;
+            }
+            
+            /* 高级动画效果 */
+            .animate-fade-in-up {
+                animation: fadeInUp 1s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            }
+            
+            .animate-slide-in-left {
+                animation: slideInLeft 1s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            }
+            
+            .animate-slide-in-right {
+                animation: slideInRight 1s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            }
+            
+            .animate-scale-in {
+                animation: scaleIn 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            }
+            
+            .animate-rotate-in {
+                animation: rotateIn 1s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            }
+            
+            .animate-bounce-in {
+                animation: bounceIn 1s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            }
+            
+            .animate-pulse-slow {
+                animation: pulse 3s ease-in-out infinite;
+            }
+            
+            .animate-float-slow {
+                animation: float 8s ease-in-out infinite;
+            }
+            
+            .animate-glow {
+                animation: glow 2s ease-in-out infinite alternate;
+            }
+            
+            /* 高级过渡效果 */
+            .transition-all-advanced {
+                transition: all 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            }
+            
+            .transition-transform-advanced {
+                transition: transform 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            }
+            
+            .transition-opacity-advanced {
+                transition: opacity 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            }
+            
+            /* 悬停效果 */
+            .hover-lift {
+                @apply transition-all-advanced hover:shadow-2xl hover:-translate-y-3 hover:scale-105;
+            }
+            
+            .hover-glow {
+                @apply transition-all-advanced hover:shadow-[0_0_25px_rgba(212,175,55,0.5)];
+            }
+            
+            .hover-rotate {
+                @apply transition-transform-advanced hover:rotate-3;
+            }
+            
+            /* 图标样式增强 */
+            .icon-container {
+                @apply relative flex items-center justify-center rounded-full bg-accent/20 transition-all-advanced hover:bg-accent/40 hover:shadow-2xl;
+            }
+            
+            .icon-container:hover {
+                transform: scale(1.1) rotate(5deg);
+            }
+            
+            .icon-container::before {
+                content: '';
+                position: absolute;
+                inset: 0;
+                border-radius: 50%;
+                background: linear-gradient(135deg, rgba(212, 175, 55, 0.3), rgba(184, 134, 11, 0.1));
+                opacity: 0;
+                transition: opacity 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            }
+            
+            .icon-container:hover::before {
+                opacity: 1;
+            }
+            
+            .icon-gold {
+                @apply text-accent text-shadow-gold transition-all-advanced hover:scale-110 hover:text-yellow-300;
+            }
+            
+            .icon-gold:hover {
+                text-shadow: 0 0 20px rgba(212, 175, 55, 0.8);
+                animation: pulse 1s ease-in-out infinite;
+            }
+            
+            .icon-bounce {
+                animation: bounce 2s ease-in-out infinite;
+            }
+            
+            @keyframes bounce {
+                0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+                40% { transform: translateY(-10px); }
+                60% { transform: translateY(-5px); }
+            }
+            
+            /* VIP样式 */
+            .vip-card {
+                @apply bg-gradient-to-br from-primary to-secondary rounded-xl shadow-2xl overflow-hidden border border-accent/30;
+                position: relative;
+                transition: all 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            }
+            
+            .vip-card::before {
+                content: '';
+                position: absolute;
+                top: 0;
+                left: 0;
+                right: 0;
+                height: 4px;
+                background: linear-gradient(90deg, #d4af37, #b8860b, #d4af37);
+                animation: gradient-shift 3s ease-in-out infinite;
+            }
+            
+            .vip-card:hover {
+                transform: translateY(-10px) scale(1.02);
+                box-shadow: 0 20px 40px rgba(212, 175, 55, 0.3);
+                border-color: rgba(212, 175, 55, 0.6);
+            }
+            
+            .vip-badge {
+                @apply absolute top-4 right-4 bg-accent text-primary text-xs font-bold py-1 px-3 rounded-full transform rotate-12 shadow-lg;
+                animation: pulse 2s ease-in-out infinite;
+            }
+            
+            .vip-text {
+                background: linear-gradient(135deg, #d4af37 0%, #ffd700 50%, #d4af37 100%);
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+                background-clip: text;
+                text-shadow: 0 0 15px rgba(212, 175, 55, 0.5);
+                animation: glow 2s ease-in-out infinite alternate;
+            }
+            
+            .vip-button {
+                @apply bg-gradient-to-r from-accent to-gold text-primary font-bold py-3 px-12 rounded-lg transition-all inline-block border border-gold-dark shadow-lg hover:shadow-xl hover:from-gold-light hover:to-accent transform hover:-translate-y-2 hover:scale-105;
+                position: relative;
+                overflow: hidden;
+                transition: all 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            }
+            
+            .vip-button::before {
+                content: '';
+                position: absolute;
+                top: -50%;
+                left: -50%;
+                width: 200%;
+                height: 200%;
+                background: linear-gradient(45deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+                transform: rotate(45deg);
+                animation: shine 3s ease-in-out infinite;
+            }
+            
+            .vip-button:hover {
+                transform: translateY(-5px) scale(1.1);
+                box-shadow: 0 15px 30px rgba(212, 175, 55, 0.4);
+            }
+            
+            .vip-feature {
+                @apply flex items-center mb-4;
+                transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            }
+            
+            .vip-feature:hover {
+                transform: translateX(10px);
+            }
+            
+            .vip-feature i {
+                @apply text-accent text-xl mr-3;
+                transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            }
+            
+            .vip-feature:hover i {
+                transform: scale(1.2) rotate(15deg);
+                text-shadow: 0 0 15px rgba(212, 175, 55, 0.8);
+            }
+            
+            @keyframes fadeInUp {
+                from {
+                    opacity: 0;
+                    transform: translateY(30px);
+                }
+                to {
+                    opacity: 1;
+                    transform: translateY(0);
+                }
+            }
+            
+            @keyframes slideInLeft {
+                from {
+                    opacity: 0;
+                    transform: translateX(-50px) rotate(-5deg);
+                }
+                to {
+                    opacity: 1;
+                    transform: translateX(0) rotate(0);
+                }
+            }
+            
+            @keyframes slideInRight {
+                from {
+                    opacity: 0;
+                    transform: translateX(50px) rotate(5deg);
+                }
+                to {
+                    opacity: 1;
+                    transform: translateX(0) rotate(0);
+                }
+            }
+            
+            @keyframes scaleIn {
+                from {
+                    opacity: 0;
+                    transform: scale(0.8) rotate(-5deg);
+                }
+                to {
+                    opacity: 1;
+                    transform: scale(1) rotate(0);
+                }
+            }
+            
+            @keyframes rotateIn {
+                from {
+                    opacity: 0;
+                    transform: rotate(-180deg) scale(0.5);
+                }
+                to {
+                    opacity: 1;
+                    transform: rotate(0) scale(1);
+                }
+            }
+            
+            @keyframes bounceIn {
+                0% {
+                    opacity: 0;
+                    transform: scale(0.3);
+                }
+                50% {
+                    opacity: 1;
+                    transform: scale(1.05);
+                }
+                70% {
+                    transform: scale(0.9);
+                }
+                100% {
+                    opacity: 1;
+                    transform: scale(1);
+                }
+            }
+            
+            @keyframes glow {
+                from {
+                    text-shadow: 0 0 10px rgba(212, 175, 55, 0.5);
+                }
+                to {
+                    text-shadow: 0 0 20px rgba(212, 175, 55, 0.8), 0 0 30px rgba(212, 175, 55, 0.5);
+                }
+            }
+            
+            @keyframes gradient-shift {
+                0% { background-position: 0% 50%; }
+                50% { background-position: 100% 50%; }
+                100% { background-position: 0% 50%; }
+            }
+            
+            @keyframes shine {
+                0% { transform: translateX(-100%) rotate(45deg); }
+                100% { transform: translateX(100%) rotate(45deg); }
+            }
+            
+            @keyframes floatDiagonal {
+                0%, 100% { transform: translate(0, 0); }
+                25% { transform: translate(20px, -20px); }
+                50% { transform: translate(40px, 0); }
+                75% { transform: translate(20px, 20px); }
+            }
+            
+            @keyframes floatCircular {
+                0% { transform: translate(0, 0) rotate(0deg); }
+                25% { transform: translate(30px, -10px) rotate(90deg); }
+                50% { transform: translate(0, -20px) rotate(180deg); }
+                75% { transform: translate(-30px, -10px) rotate(270deg); }
+                100% { transform: translate(0, 0) rotate(360deg); }
+            }
+            
+            @keyframes flow {
+                0% { transform: translateX(-100%) translateY(0); opacity: 0; }
+                50% { opacity: 1; }
+                100% { transform: translateX(100vw) translateY(0); opacity: 0; }
+            }
+        }
+    </style>
+</head>
+<body class="font-sans bg-primary text-light bg-texture opacity-0 transition-opacity duration-1000">
+    <!-- 动态背景 -->
+    <div id="dynamic-bg" class="fixed inset-0 z-[-1] opacity-30"></div>
+    <!-- 3D背景装饰 -->
+    <div id="3d-decorations" class="fixed inset-0 z-[-1] pointer-events-none"></div>
+    
+    <!-- 导航栏 -->
+    <nav class="bg-dark text-light shadow-lg fixed w-full z-50">
+        <div class="container mx-auto px-4 py-3">
+            <div class="flex justify-between items-center">
+                <!-- Logo -->
+                <div class="flex items-center space-x-4">
+                    <div class="bg-accent text-primary p-3 icon-container vintage-border animate-pulse-gold">
+                        <i class="fa fa-graduation-cap text-2xl"></i>
+                    </div>
+                    <div>
+                        <div class="relative">
+                            <h1 class="text-2xl font-bold font-serif gold-text">汶城中学</h1>
+                            <span class="absolute -top-2 -right-8 text-xs font-bold text-accent animate-glow">PRO</span>
+                        </div>
+                        <p class="text-xs text-accent/70 uppercase tracking-wider">WENCHENG HIGH SCHOOL</p>
+                    </div>
+                </div>
+                
+                <!-- 桌面导航 -->
+                <div class="hidden md:flex space-x-10">
+                    <a href="#home" class="nav-link">首页</a>
+                    <a href="#about" class="nav-link">学校概况</a>
+                    <a href="#history" class="nav-link">历史沿革</a>
+                    <a href="#campus" class="nav-link">校园文化</a>
+                    <a href="#faculty" class="nav-link">师资力量</a>
+                    <a href="#achievements" class="nav-link">办学成果</a>
+                    <a href="#alumni" class="nav-link">杰出校友</a>
+                    <a href="#news" class="nav-link">新闻动态</a>
+                    <a href="#vip" class="nav-link vip-text font-bold">VIP专区</a>
+                    <a href="#contact" class="nav-link">联系我们</a>
+                </div>
+                
+                <!-- 移动端菜单按钮 -->
+                <div class="md:hidden">
+                    <button id="menu-toggle" class="text-light focus:outline-none">
+                        <i class="fa fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- 移动端导航菜单 -->
+            <div id="mobile-menu" class="md:hidden hidden mt-4 pb-2 vintage-border rounded-lg p-4">
+                <a href="#home" class="block py-2 hover:text-accent transition-colors">首页</a>
+                <a href="#about" class="block py-2 hover:text-accent transition-colors">学校概况</a>
+                <a href="#history" class="block py-2 hover:text-accent transition-colors">历史沿革</a>
+                <a href="#campus" class="block py-2 hover:text-accent transition-colors">校园文化</a>
+                <a href="#faculty" class="block py-2 hover:text-accent transition-colors">师资力量</a>
+                <a href="#achievements" class="block py-2 hover:text-accent transition-colors">办学成果</a>
+                <a href="#alumni" class="block py-2 hover:text-accent transition-colors">杰出校友</a>
+                <a href="#news" class="block py-2 hover:text-accent transition-colors">新闻动态</a>
+                <a href="#vip" class="block py-2 vip-text font-bold transition-colors">VIP专区</a>
+                <a href="#contact" class="block py-2 hover:text-accent transition-colors">联系我们</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 首页横幅 -->
+    <section id="home" class="relative h-screen flex items-center justify-center overflow-hidden bg-dark">
+        <div class="absolute inset-0 z-0">
+            <div class="absolute inset-0 hero-overlay"></div>
+            <!-- 装饰性几何图案 -->
+            <div class="absolute top-0 left-0 w-full h-full opacity-10">
+                <div class="absolute top-1/4 left-1/4 w-64 h-64 border-2 border-accent rounded-full animate-pulse-gold animate-float"></div>
+                <div class="absolute bottom-1/4 right-1/4 w-96 h-96 border-2 border-accent rounded-full animate-pulse-gold animate-float-delay-1" style="animation-delay: 0.5s;"></div>
+                <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-128 h-128 border-2 border-accent rounded-full animate-pulse-gold animate-float-delay-2" style="animation-delay: 1s;"></div>
+                <!-- 装饰性线条 -->
+                <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-accent to-transparent"></div>
+                <div class="absolute bottom-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-accent to-transparent"></div>
+                <div class="absolute top-0 left-0 h-full w-1 bg-gradient-to-b from-transparent via-accent to-transparent"></div>
+                <div class="absolute top-0 right-0 h-full w-1 bg-gradient-to-b from-transparent via-accent to-transparent"></div>
+            </div>
+        </div>
+        <div class="container mx-auto px-4 z-10 text-center text-light">
+            <div class="mb-12 animate-fade-in">
+                <div class="inline-block bg-primary/60 backdrop-blur-md px-12 py-8 rounded-lg vintage-border card-hover 3d-card">
+                    <h1 class="text-5xl md:text-7xl font-bold mb-6 text-shadow text-shadow-gold font-serif gold-text animate-slide-up">汶城中学</h1>
+                    <p class="text-lg md:text-xl text-shadow text-accent/80 uppercase tracking-wider animate-slide-up" style="animation-delay: 0.2s;">WENCHENG HIGH SCHOOL</p>
+                    <div class="vintage-divider my-8 w-64 mx-auto animate-fade-in" style="animation-delay: 0.4s;"></div>
+                    <p class="text-xl md:text-2xl text-shadow max-w-3xl mx-auto animate-slide-up" style="animation-delay: 0.6s;">
+                        山东省规范化学校 · 省级地震科普示范学校
+                    </p>
+                </div>
+            </div>
+            <div class="mb-16 max-w-2xl mx-auto animate-slide-up" style="animation-delay: 0.8s;">
+                <p class="text-lg md:text-xl font-semibold italic text-shadow text-accent/90 text-shadow-gold">
+                    以人为本，彰显特色、科研兴校、质量强校
+                </p>
+            </div>
+            <div class="flex flex-wrap justify-center gap-8 animate-slide-up" style="animation-delay: 1s;">
+                <a href="#about" class="vintage-button">
+                    学校概况
+                </a>
+                <a href="#history" class="vintage-button-outline">
+                    历史沿革
+                </a>
+                <a href="#news" class="vintage-button-outline">
+                    新闻动态
+                </a>
+            </div>
+        </div>
+        <div class="absolute bottom-12 left-1/2 transform -translate-x-1/2 z-10">
+            <a href="#about" class="text-accent animate-bounce">
+                <i class="fa fa-chevron-down text-2xl"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- 学校概况 -->
+    <section id="about" class="py-24 bg-secondary">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-20 scroll-reveal">
+                <h2 class="section-title gold-text text-shadow-gold">学校概况</h2>
+                <div class="vintage-divider w-32 mx-auto mb-6"></div>
+                <p class="section-subtitle">
+                    汶城中学创建于1949年，是山东省规范化学校、省级地震科普示范学校，以培养高素质人才为目标，致力于打造一流的教育教学环境。
+                </p>
+            </div>
+            
+            <div class="max-w-5xl mx-auto">
+                <div class="university-card mb-12 vintage-border card-hover scroll-reveal 3d-card">
+                    <h3 class="text-2xl font-semibold text-accent mb-6 font-serif gold-text">学校简介</h3>
+                    <p class="text-gray-300 mb-6 leading-relaxed">
+                        汶城中学是山东省泰安市新泰市一所公立完全中学，创办于1949年，前身为新汶煤矿职工子弟小学。1981年中小学分离后成立新汶矿业集团第二中学，2008年3月移交新泰市教育局管理并更为现名。
+                    </p>
+                    <p class="text-gray-300 leading-relaxed">
+                        学校地处新泰市新汶办事处，紧靠新汶矿业集团机关驻地，毗邻京沪高速公路，地理位置十分优越。学校是泰安市花园式单位，绿化面积达16000多平方米，学校内部建设错落有致、移步换景，三季有花、四季长青。
+                    </p>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+                    <div class="university-card vintage-border card-hover scroll-reveal 3d-card" style="transition-delay: 0.2s;">
+                        <h4 class="text-xl font-semibold text-accent mb-4 font-serif gold-text">办学理念</h4>
+                        <p class="text-gray-300">以人为本，彰显特色、科研兴校、质量强校</p>
+                    </div>
+                    <div class="university-card vintage-border card-hover scroll-reveal 3d-card" style="transition-delay: 0.4s;">
+                        <h4 class="text-xl font-semibold text-accent mb-4 font-serif gold-text">办学宗旨</h4>
+                        <p class="text-gray-300">培养合格加特长的人才</p>
+                    </div>
+                    <div class="university-card vintage-border card-hover scroll-reveal 3d-card" style="transition-delay: 0.6s;">
+                        <h4 class="text-xl font-semibold text-accent mb-4 font-serif gold-text">教学策略</h4>
+                        <p class="text-gray-300">分层教学、分类指导、因材施教、整体推进</p>
+                    </div>
+                </div>
+                
+                <div class="bg-primary rounded-lg p-8 vintage-border card-hover scroll-reveal 3d-card">
+                    <h3 class="text-2xl font-semibold text-accent mb-8 font-serif gold-text">学校规模</h3>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                        <div class="text-center scroll-reveal" style="transition-delay: 0.2s;">
+                            <div class="text-4xl font-bold text-accent mb-2 gold-text text-shadow-gold">3000+</div>
+                            <p class="text-gray-400">在校学生</p>
+                        </div>
+                        <div class="text-center scroll-reveal" style="transition-delay: 0.4s;">
+                            <div class="text-4xl font-bold text-accent mb-2 gold-text text-shadow-gold">228</div>
+                            <p class="text-gray-400">专任教师</p>
+                        </div>
+                        <div class="text-center scroll-reveal" style="transition-delay: 0.6s;">
+                            <div class="text-4xl font-bold text-accent mb-2 gold-text text-shadow-gold">53</div>
+                            <p class="text-gray-400">高初中教学班</p>
+                        </div>
+                        <div class="text-center scroll-reveal" style="transition-delay: 0.8s;">
+                            <div class="text-4xl font-bold text-accent mb-2 gold-text text-shadow-gold">108</div>
+                            <p class="text-gray-400">高级教师</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 历史沿革 -->
+    <section id="history" class="py-24 bg-primary">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-20 scroll-reveal">
+                <h2 class="section-title gold-text text-shadow-gold">历史沿革</h2>
+                <div class="vintage-divider w-32 mx-auto mb-6"></div>
+                <p class="section-subtitle">
+                    汶城中学有着悠久的历史和深厚的文化底蕴，从1949年创办至今，经历了多个重要发展阶段。
+                </p>
+            </div>
+            
+            <div class="max-w-4xl mx-auto relative">
+                <!-- 时间线 -->
+                <div class="hidden md:block absolute left-1/2 transform -translate-x-1/2 h-full w-1 bg-gradient-to-b from-accent/30 via-accent/60 to-accent/30"></div>
+                
+                <!-- 时间点1 -->
+                <div class="mb-16 md:mb-28 relative scroll-reveal">
+                    <div class="md:flex items-center">
+                        <div class="md:w-1/2 md:pr-16 md:text-right mb-8 md:mb-0">
+                            <div class="inline-block bg-accent text-primary px-6 py-2 rounded-lg mb-4 vintage-border card-hover 3d-card">
+                                <h3 class="text-2xl font-bold font-serif">1949年</h3>
+                            </div>
+                            <div class="university-card inline-block text-left vintage-border card-hover 3d-card">
+                                <h4 class="text-xl font-semibold text-accent mb-3 font-serif gold-text">学校始建</h4>
+                                <p class="text-gray-300">当时名为新汶煤矿职工子弟小学，为学校的发展奠定了基础</p>
+                            </div>
+                        </div>
+                        <div class="hidden md:block absolute left-1/2 transform -translate-x-1/2 w-8 h-8 rounded-full bg-accent border-4 border-primary shadow-lg animate-pulse-gold"></div>
+                        <div class="md:w-1/2 md:pl-16"></div>
+                    </div>
+                </div>
+                
+                <!-- 时间点2 -->
+                <div class="mb-16 md:mb-28 relative scroll-reveal" style="transition-delay: 0.2s;">
+                    <div class="md:flex items-center">
+                        <div class="md:w-1/2 md:pr-16"></div>
+                        <div class="hidden md:block absolute left-1/2 transform -translate-x-1/2 w-8 h-8 rounded-full bg-accent border-4 border-primary shadow-lg animate-pulse-gold"></div>
+                        <div class="md:w-1/2 md:pl-16 mb-8 md:mb-0">
+                            <div class="inline-block bg-accent text-primary px-6 py-2 rounded-lg mb-4 vintage-border card-hover 3d-card">
+                                <h3 class="text-2xl font-bold font-serif">1981年</h3>
+                            </div>
+                            <div class="university-card vintage-border card-hover 3d-card">
+                                <h4 class="text-xl font-semibold text-accent mb-3 font-serif gold-text">中小学分离</h4>
+                                <p class="text-gray-300">成立了新汶矿业集团第二中学，开始了独立的中学教育发展历程</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 时间点3 -->
+                <div class="mb-16 md:mb-28 relative scroll-reveal" style="transition-delay: 0.4s;">
+                    <div class="md:flex items-center">
+                        <div class="md:w-1/2 md:pr-16 md:text-right mb-8 md:mb-0">
+                            <div class="inline-block bg-accent text-primary px-6 py-2 rounded-lg mb-4 vintage-border card-hover 3d-card">
+                                <h3 class="text-2xl font-bold font-serif">2008年</h3>
+                            </div>
+                            <div class="university-card inline-block text-left vintage-border card-hover 3d-card">
+                                <h4 class="text-xl font-semibold text-accent mb-3 font-serif gold-text">更名改制</h4>
+                                <p class="text-gray-300">学校移交新泰市教育局管理，改为现名汶城中学</p>
+                            </div>
+                        </div>
+                        <div class="hidden md:block absolute left-1/2 transform -translate-x-1/2 w-8 h-8 rounded-full bg-accent border-4 border-primary shadow-lg animate-pulse-gold"></div>
+                        <div class="md:w-1/2 md:pl-16"></div>
+                    </div>
+                </div>
+                
+                <!-- 时间点4 -->
+                <div class="relative scroll-reveal" style="transition-delay: 0.6s;">
+                    <div class="md:flex items-center">
+                        <div class="md:w-1/2 md:pr-16"></div>
+                        <div class="hidden md:block absolute left-1/2 transform -translate-x-1/2 w-8 h-8 rounded-full bg-accent border-4 border-primary shadow-lg animate-pulse-gold"></div>
+                        <div class="md:w-1/2 md:pl-16">
+                            <div class="inline-block bg-accent text-primary px-6 py-2 rounded-lg mb-4 vintage-border card-hover 3d-card">
+                                <h3 class="text-2xl font-bold font-serif">2018年</h3>
+                            </div>
+                            <div class="university-card vintage-border card-hover 3d-card">
+                                <h4 class="text-xl font-semibold text-accent mb-3 font-serif gold-text">校区扩建</h4>
+                                <p class="text-gray-300">启动新校区扩建工程，规划面积120余亩，为学校的未来发展提供了更广阔的空间</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 校园文化 -->
+    <section id="campus" class="py-24 bg-secondary">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-20 scroll-reveal">
+                <h2 class="section-title gold-text text-shadow-gold">校园文化</h2>
+                <div class="vintage-divider w-32 mx-auto mb-6"></div>
+                <p class="section-subtitle">
+                    汶城中学注重校园文化建设，通过丰富多彩的文化活动和历史传承，营造浓厚的学术氛围和育人环境。
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-16 mb-20">
+                <div class="university-card vintage-border card-hover scroll-reveal animate-slide-in-left 3d-card">
+                    <h3 class="text-2xl font-semibold text-accent mb-6 font-serif gold-text">校史馆</h3>
+                    <p class="text-gray-300 leading-relaxed">
+                        汶城中学校史馆是学校历史文化的重要载体，陈列着1957年电子钟等珍贵历史物件，展示了学校从1949年创建至今的发展历程。校史馆不仅是学校的文化地标，也是对学生进行校史教育和爱国主义教育的重要场所。
+                    </p>
+                </div>
+                <div class="university-card vintage-border card-hover scroll-reveal animate-slide-in-right 3d-card">
+                    <h3 class="text-2xl font-semibold text-accent mb-6 font-serif gold-text">校园活动</h3>
+                    <p class="text-gray-300 leading-relaxed">
+                        学校每年举办丰富多彩的校园活动，包括科技节、文化艺术节、体育节等，为学生提供展示才华的平台。这些活动不仅丰富了学生的校园生活，也培养了学生的创新精神和实践能力。
+                    </p>
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="university-card vintage-border card-hover scroll-reveal 3d-card" style="transition-delay: 0.2s;">
+                    <div class="w-16 h-16 icon-container mx-auto mb-6 animate-pulse-gold">
+                        <i class="fa fa-book icon-gold text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-accent mb-4 font-serif gold-text">教育理念</h3>
+                    <p class="text-gray-300">
+                        推行"小坡度密台阶"教育理念，实施"五育并举"模式，建立四级自主管理体系，促进学生全面发展。
+                    </p>
+                </div>
+                <div class="university-card vintage-border card-hover scroll-reveal 3d-card" style="transition-delay: 0.4s;">
+                    <div class="w-16 h-16 icon-container mx-auto mb-6 animate-pulse-gold">
+                        <i class="fa fa-users icon-gold text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-accent mb-4 font-serif gold-text">学生社团</h3>
+                    <p class="text-gray-300">
+                        学校拥有多个学生社团，包括文学社、科技社、艺术社、体育社等，为学生提供多元化的兴趣发展平台。
+                    </p>
+                </div>
+                <div class="university-card vintage-border card-hover scroll-reveal 3d-card" style="transition-delay: 0.6s;">
+                    <div class="w-16 h-16 icon-container mx-auto mb-6 animate-pulse-gold">
+                        <i class="fa fa-leaf icon-gold text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-accent mb-4 font-serif gold-text">校园环境</h3>
+                    <p class="text-gray-300">
+                        学校是泰安市花园式单位，绿化面积达16000多平方米，校园内部建设错落有致、移步换景，三季有花、四季长青。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 新闻动态 -->
+    <section id="news" class="py-24 bg-primary">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-20 scroll-reveal">
+                <h2 class="section-title gold-text text-shadow-gold">新闻动态</h2>
+                <div class="vintage-divider w-32 mx-auto mb-6"></div>
+                <p class="section-subtitle">
+                    了解汶城中学最新动态和校园活动
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="university-card vintage-border card-hover scroll-reveal 3d-card" style="transition-delay: 0.2s;">
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <span class="bg-accent text-primary text-xs px-3 py-1 rounded-full">校园新闻</span>
+                            <span class="ml-auto text-gray-400 text-sm">2024-09-01</span>
+                        </div>
+                        <h3 class="text-xl font-semibold text-accent mb-4 font-serif gold-text">汶城中学2024-2025学年开学典礼隆重举行</h3>
+                        <p class="text-gray-300 mb-6">9月1日，汶城中学举行2024-2025学年开学典礼，全体师生参加了此次活动。校长菅本凯发表了热情洋溢的讲话，鼓励同学们在新的学年里努力学习，追求卓越，为实现自己的梦想而奋斗。</p>
+                        <a href="#" class="text-accent hover:text-yellow-400 transition-colors font-medium inline-flex items-center">
+                            阅读更多 <i class="fa fa-arrow-right ml-2 transition-transform hover:translate-x-1"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="university-card vintage-border card-hover scroll-reveal 3d-card" style="transition-delay: 0.4s;">
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <span class="bg-accent text-primary text-xs px-3 py-1 rounded-full">体育活动</span>
+                            <span class="ml-auto text-gray-400 text-sm">2024-05-20</span>
+                        </div>
+                        <h3 class="text-xl font-semibold text-accent mb-4 font-serif gold-text">汶城中学2024年春季运动会圆满结束</h3>
+                        <p class="text-gray-300 mb-6">5月20日，汶城中学2024年春季运动会圆满结束。本届运动会共有1200余名学生参加了田径、球类等多个项目的比赛，展现了良好的体育精神和团队合作能力，丰富了校园文化生活。</p>
+                        <a href="#" class="text-accent hover:text-yellow-400 transition-colors font-medium inline-flex items-center">
+                            阅读更多 <i class="fa fa-arrow-right ml-2 transition-transform hover:translate-x-1"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="university-card vintage-border card-hover scroll-reveal 3d-card" style="transition-delay: 0.6s;">
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <span class="bg-accent text-primary text-xs px-3 py-1 rounded-full">教育教学</span>
+                            <span class="ml-auto text-gray-400 text-sm">2024-03-15</span>
+                        </div>
+                        <h3 class="text-xl font-semibold text-accent mb-4 font-serif gold-text">汶城中学在2024年全市教学质量评估中获佳绩</h3>
+                        <p class="text-gray-300 mb-6">在2023-2024学年第二学期全市教学质量评估中，汶城中学取得了优异成绩，多个学科位居全市前列。这是全体师生共同努力的结果，体现了学校高质量的教育教学水平。</p>
+                        <a href="#" class="text-accent hover:text-yellow-400 transition-colors font-medium inline-flex items-center">
+                            阅读更多 <i class="fa fa-arrow-right ml-2 transition-transform hover:translate-x-1"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-16 scroll-reveal">
+                <a href="#" class="vintage-button">
+                    查看更多新闻
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 师资力量 -->
+    <section id="faculty" class="py-24 bg-secondary">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-20 scroll-reveal">
+                <h2 class="section-title gold-text text-shadow-gold">师资力量</h2>
+                <div class="vintage-divider w-32 mx-auto mb-6"></div>
+                <p class="section-subtitle">
+                    学校拥有一支高素质、专业化的教师队伍，为学生的成长和发展提供有力保障。
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+                <div class="university-card text-center vintage-border card-hover scroll-reveal 3d-card" style="transition-delay: 0.2s;">
+                    <div class="w-36 h-36 icon-container mx-auto mb-6 vintage-border animate-pulse-gold">
+                        <i class="fa fa-user-circle icon-gold text-5xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-accent mb-2 font-serif gold-text">菅本凯</h3>
+                    <p class="text-gray-400 mb-4">校长</p>
+                    <p class="text-gray-300">
+                        拥有丰富的教育管理经验，致力于学校的全面发展和教育质量的提升。
+                    </p>
+                </div>
+                <div class="university-card text-center vintage-border card-hover scroll-reveal 3d-card" style="transition-delay: 0.4s;">
+                    <div class="w-36 h-36 icon-container mx-auto mb-6 vintage-border animate-pulse-gold">
+                        <i class="fa fa-user-circle icon-gold text-5xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-accent mb-2 font-serif gold-text">刘峰</h3>
+                    <p class="text-gray-400 mb-4">校长</p>
+                    <p class="text-gray-300">
+                        注重教育创新，推动学校教学改革，提高教育教学质量。
+                    </p>
+                </div>
+                <div class="university-card text-center vintage-border card-hover scroll-reveal 3d-card" style="transition-delay: 0.6s;">
+                    <div class="w-36 h-36 icon-container mx-auto mb-6 vintage-border animate-pulse-gold">
+                        <i class="fa fa-user-circle icon-gold text-5xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-accent mb-2 font-serif gold-text">李修进</h3>
+                    <p class="text-gray-400 mb-4">副校长</p>
+                    <p class="text-gray-300">
+                        分管教学工作，致力于提升教师专业水平和学生学习成绩。
+                    </p>
+                </div>
+            </div>
+            
+            <div class="university-card vintage-border card-hover scroll-reveal 3d-card">
+                <h3 class="text-2xl font-semibold text-accent mb-8 font-serif gold-text">教师团队优势</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="flex items-start scroll-reveal" style="transition-delay: 0.2s;">
+                        <div class="bg-primary p-4 rounded-full mr-6 vintage-border animate-pulse-gold">
+                            <i class="fa fa-check icon-gold text-xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-semibold text-accent mb-3 font-serif gold-text">高学历教师队伍</h4>
+                            <p class="text-gray-300">
+                                专兼职教师学历达标率100%，拥有丰富的教学经验和专业知识。
+                            </p>
+                        </div>
+                    </div>
+                    <div class="flex items-start scroll-reveal" style="transition-delay: 0.4s;">
+                        <div class="bg-primary p-4 rounded-full mr-6 vintage-border animate-pulse-gold">
+                            <i class="fa fa-check icon-gold text-xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-semibold text-accent mb-3 font-serif gold-text">高级教师比例高</h4>
+                            <p class="text-gray-300">
+                                高级教师近百人，占教师总数的一半以上，教学经验丰富。
+                            </p>
+                        </div>
+                    </div>
+                    <div class="flex items-start scroll-reveal" style="transition-delay: 0.6s;">
+                        <div class="bg-primary p-4 rounded-full mr-6 vintage-border animate-pulse-gold">
+                            <i class="fa fa-check icon-gold text-xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-semibold text-accent mb-3 font-serif gold-text">分层教学模式</h4>
+                            <p class="text-gray-300">
+                                实施分层教学、分类指导、因材施教、整体推进的教学策略。
+                            </p>
+                        </div>
+                    </div>
+                    <div class="flex items-start scroll-reveal" style="transition-delay: 0.8s;">
+                        <div class="bg-primary p-4 rounded-full mr-6 vintage-border animate-pulse-gold">
+                            <i class="fa fa-check icon-gold text-xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-semibold text-accent mb-3 font-serif gold-text">科研兴校</h4>
+                            <p class="text-gray-300">
+                                注重教育科研，不断探索教育教学新方法，提高教学质量。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 办学成果 -->
+    <section id="achievements" class="py-24 bg-primary">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-20 scroll-reveal">
+                <h2 class="section-title gold-text text-shadow-gold">办学成果</h2>
+                <div class="vintage-divider w-32 mx-auto mb-6"></div>
+                <p class="section-subtitle">
+                    学校按照"以人为本，彰显特色、科研兴校、质量强校"的办学理念，以培养合格加特长的人才为宗旨，大力推进素质教育，取得了显著的办学成果。
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-16">
+                <div>
+                    <h3 class="text-2xl font-semibold text-accent mb-8 font-serif gold-text scroll-reveal">学校精神</h3>
+                    <div class="space-y-6">
+                        <div class="university-card vintage-border card-hover scroll-reveal 3d-card" style="transition-delay: 0.2s;">
+                            <h4 class="text-xl font-semibold text-accent mb-4 font-serif gold-text">办学理念</h4>
+                            <p class="text-gray-300">以人为本，彰显特色、科研兴校、质量强校</p>
+                        </div>
+                        <div class="university-card vintage-border card-hover scroll-reveal 3d-card" style="transition-delay: 0.4s;">
+                            <h4 class="text-xl font-semibold text-accent mb-4 font-serif gold-text">办学宗旨</h4>
+                            <p class="text-gray-300">培养合格加特长的人才</p>
+                        </div>
+                        <div class="university-card vintage-border card-hover scroll-reveal 3d-card" style="transition-delay: 0.6s;">
+                            <h4 class="text-xl font-semibold text-accent mb-4 font-serif gold-text">教育理念</h4>
+                            <p class="text-gray-300">小坡度密台阶</p>
+                        </div>
+                        <div class="university-card vintage-border card-hover scroll-reveal 3d-card" style="transition-delay: 0.8s;">
+                            <h4 class="text-xl font-semibold text-accent mb-4 font-serif gold-text">育人模式</h4>
+                            <p class="text-gray-300">五育并举</p>
+                        </div>
+                        <div class="university-card vintage-border card-hover scroll-reveal 3d-card" style="transition-delay: 1s;">
+                            <h4 class="text-xl font-semibold text-accent mb-4 font-serif gold-text">管理体系</h4>
+                            <p class="text-gray-300">四级自主管理体系</p>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-2xl font-semibold text-accent mb-8 font-serif gold-text scroll-reveal">学校荣誉</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="university-card vintage-border card-hover scroll-reveal 3d-card" style="transition-delay: 0.2s;">
+                            <div class="flex items-center mb-4">
+                                <i class="fa fa-trophy icon-gold text-2xl mr-4 animate-pulse-gold"></i>
+                                <h4 class="font-semibold text-accent gold-text">煤炭部标准化学校</h4>
+                            </div>
+                        </div>
+                        <div class="university-card vintage-border card-hover scroll-reveal 3d-card" style="transition-delay: 0.3s;">
+                            <div class="flex items-center mb-4">
+                                <i class="fa fa-trophy icon-gold text-2xl mr-4 animate-pulse-gold"></i>
+                                <h4 class="font-semibold text-accent gold-text">山东省规范化学校</h4>
+                            </div>
+                        </div>
+                        <div class="university-card vintage-border card-hover scroll-reveal 3d-card" style="transition-delay: 0.4s;">
+                            <div class="flex items-center mb-4">
+                                <i class="fa fa-trophy icon-gold text-2xl mr-4 animate-pulse-gold"></i>
+                                <h4 class="font-semibold text-accent gold-text">山东省双语教育研究试验基地</h4>
+                            </div>
+                        </div>
+                        <div class="university-card vintage-border card-hover scroll-reveal 3d-card" style="transition-delay: 0.5s;">
+                            <div class="flex items-center mb-4">
+                                <i class="fa fa-trophy icon-gold text-2xl mr-4 animate-pulse-gold"></i>
+                                <h4 class="font-semibold text-accent gold-text">山东省中小学教师远程研修组织工作先进单位</h4>
+                            </div>
+                        </div>
+                        <div class="university-card vintage-border card-hover scroll-reveal 3d-card" style="transition-delay: 0.6s;">
+                            <div class="flex items-center mb-4">
+                                <i class="fa fa-trophy icon-gold text-2xl mr-4 animate-pulse-gold"></i>
+                                <h4 class="font-semibold text-accent gold-text">山东省煤炭系统艺术教育特色学校</h4>
+                            </div>
+                        </div>
+                        <div class="university-card vintage-border card-hover scroll-reveal 3d-card" style="transition-delay: 0.7s;">
+                            <div class="flex items-center mb-4">
+                                <i class="fa fa-trophy icon-gold text-2xl mr-4 animate-pulse-gold"></i>
+                                <h4 class="font-semibold text-accent gold-text">泰安市精神文明建设示范点</h4>
+                            </div>
+                        </div>
+                        <div class="university-card vintage-border card-hover scroll-reveal 3d-card" style="transition-delay: 0.8s;">
+                            <div class="flex items-center mb-4">
+                                <i class="fa fa-trophy icon-gold text-2xl mr-4 animate-pulse-gold"></i>
+                                <h4 class="font-semibold text-accent gold-text">泰安市国防教育基地</h4>
+                            </div>
+                        </div>
+                        <div class="university-card vintage-border card-hover scroll-reveal 3d-card" style="transition-delay: 0.9s;">
+                            <div class="flex items-center mb-4">
+                                <i class="fa fa-trophy icon-gold text-2xl mr-4 animate-pulse-gold"></i>
+                                <h4 class="font-semibold text-accent gold-text">泰安市教书育人先进单位</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 杰出校友 -->
+    <section id="alumni" class="py-24 bg-secondary">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-20 scroll-reveal">
+                <h2 class="section-title gold-text text-shadow-gold">杰出校友</h2>
+                <div class="vintage-divider w-32 mx-auto mb-6"></div>
+                <p class="section-subtitle">
+                    多年来，学校为北大、清华、人大等高等学府输送了大批优秀学生，并培养出众多杰出人才，在各个领域取得了显著成就。
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="university-card text-center vintage-border card-hover scroll-reveal 3d-card" style="transition-delay: 0.2s;">
+                    <div class="w-36 h-36 icon-container mx-auto mb-6 vintage-border animate-pulse-gold">
+                        <i class="fa fa-trophy icon-gold text-5xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-accent mb-2 font-serif gold-text">王根英</h3>
+                    <p class="text-gray-400 mb-4">世界举重冠军</p>
+                    <p class="text-gray-300">
+                        汶城中学优秀校友，在国际举重比赛中取得优异成绩，为国家争光。
+                    </p>
+                </div>
+                <div class="university-card text-center vintage-border card-hover scroll-reveal 3d-card" style="transition-delay: 0.4s;">
+                    <div class="w-36 h-36 icon-container mx-auto mb-6 vintage-border animate-pulse-gold">
+                        <i class="fa fa-music icon-gold text-5xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-accent mb-2 font-serif gold-text">李振涛</h3>
+                    <p class="text-gray-400 mb-4">青年歌唱家</p>
+                    <p class="text-gray-300">
+                        汶城中学优秀校友，在音乐领域取得显著成就，成为知名青年歌唱家。
+                    </p>
+                </div>
+                <div class="university-card text-center vintage-border card-hover scroll-reveal 3d-card" style="transition-delay: 0.6s;">
+                    <div class="w-36 h-36 icon-container mx-auto mb-6 vintage-border animate-pulse-gold">
+                        <i class="fa fa-graduation-cap icon-gold text-5xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-accent mb-2 font-serif gold-text">孙志远</h3>
+                    <p class="text-gray-400 mb-4">中国科技大学郭沫若奖学金获得者</p>
+                    <p class="text-gray-300">
+                        2013年，获中国科技大学郭沫若奖学金并被保送到美国西北大学免费攻读博士学位，成为泰安市三十多年来获此殊荣的第一人。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VIP专区 -->
+    <section id="vip" class="py-24 bg-primary relative overflow-hidden">
+        <div class="absolute inset-0 z-0 opacity-20">
+            <div class="absolute top-0 left-0 w-full h-full">
+                <div class="absolute top-1/4 left-1/4 w-96 h-96 border-2 border-accent rounded-full animate-pulse-gold animate-float"></div>
+                <div class="absolute bottom-1/4 right-1/4 w-64 h-64 border-2 border-accent rounded-full animate-pulse-gold animate-float-delay-1"></div>
+            </div>
+        </div>
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="text-center mb-20 scroll-reveal">
+                <h2 class="section-title vip-text text-4xl md:text-5xl font-bold mb-6 font-serif">VIP 专属服务</h2>
+                <div class="vintage-divider w-48 mx-auto mb-8"></div>
+                <p class="section-subtitle text-xl">
+                    为优秀学生和家长提供专属的VIP服务，享受尊贵体验
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- VIP特权 -->
+                <div class="vip-card p-8 scroll-reveal animate-slide-in-left">
+                    <div class="vip-badge">VIP EXCLUSIVE</div>
+                    <h3 class="text-3xl font-bold mb-6 font-serif vip-text">VIP 特权</h3>
+                    <div class="space-y-6">
+                        <div class="vip-feature">
+                            <i class="fa fa-star icon-gold"></i>
+                            <div>
+                                <h4 class="text-xl font-semibold text-accent">优先录取通道</h4>
+                                <p class="text-gray-300">VIP学生享受优先录取权，确保优质教育资源</p>
+                            </div>
+                        </div>
+                        <div class="vip-feature">
+                            <i class="fa fa-user icon-gold"></i>
+                            <div>
+                                <h4 class="text-xl font-semibold text-accent">专属导师</h4>
+                                <p class="text-gray-300">配备专属学习导师，提供个性化学习规划</p>
+                            </div>
+                        </div>
+                        <div class="vip-feature">
+                            <i class="fa fa-graduation-cap icon-gold"></i>
+                            <div>
+                                <h4 class="text-xl font-semibold text-accent">精英课程</h4>
+                                <p class="text-gray-300">独家开设的精英课程，提升学术竞争力</p>
+                            </div>
+                        </div>
+                        <div class="vip-feature">
+                            <i class="fa fa-globe icon-gold"></i>
+                            <div>
+                                <h4 class="text-xl font-semibold text-accent">国际交流</h4>
+                                <p class="text-gray-300">优先参与国际交流项目，拓展全球视野</p>
+                            </div>
+                        </div>
+                        <div class="vip-feature">
+                            <i class="fa fa-trophy icon-gold"></i>
+                            <div>
+                                <h4 class="text-xl font-semibold text-accent">奖学金优先</h4>
+                                <p class="text-gray-300">优先获得各类奖学金和荣誉称号</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- VIP等级系统 -->
+                <div class="vip-card p-8 scroll-reveal animate-slide-in-right">
+                    <div class="vip-badge">VIP LEVELS</div>
+                    <h3 class="text-3xl font-bold mb-6 font-serif vip-text">VIP 等级系统</h3>
+                    <div class="space-y-8">
+                        <div class="vip-feature">
+                            <div class="w-12 h-12 icon-container mr-4 hover-lift">
+                                <i class="fa fa-user icon-gold text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-semibold text-accent">青铜会员</h4>
+                                <p class="text-gray-300">免费版用户，享受基础VIP服务</p>
+                            </div>
+                        </div>
+                        <div class="vip-feature">
+                            <div class="w-12 h-12 icon-container mr-4 hover-lift">
+                                <i class="fa fa-briefcase icon-gold text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-semibold text-accent">白银会员</h4>
+                                <p class="text-gray-300">专业版用户，享受中级VIP服务</p>
+                            </div>
+                        </div>
+                        <div class="vip-feature">
+                            <div class="w-12 h-12 icon-container mr-4 hover-lift">
+                                <i class="fa fa-star icon-gold text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-semibold text-accent">黄金会员</h4>
+                                <p class="text-gray-300">尊享版用户，享受高级VIP服务</p>
+                            </div>
+                        </div>
+                        <div class="vip-feature">
+                            <div class="w-12 h-12 icon-container mr-4 hover-lift">
+                                <i class="fa fa-diamond icon-gold text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-semibold text-accent">钻石会员</h4>
+                                <p class="text-gray-300">至臻版用户，享受顶级VIP服务</p>
+                            </div>
+                        </div>
+                        <div class="vip-feature">
+                            <div class="w-12 h-12 icon-container mr-4 hover-lift animate-pulse-gold">
+                                <i class="fa fa-crown icon-gold text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-semibold text-accent">至臻会员</h4>
+                                <p class="text-gray-300">至臻版年付用户，享受极致VIP服务</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            
+            <!-- VIP申请 -->
+            <div class="vip-card p-8 scroll-reveal" style="transition-delay: 0.6s;">
+                <h3 class="text-3xl font-bold mb-6 font-serif vip-text">成为 VIP</h3>
+                <p class="text-gray-300 mb-8 text-lg">
+                    填写以下信息，申请成为汶城中学VIP会员，享受尊贵服务
+                </p>
+                <form class="space-y-6">
+                    <div>
+                        <label for="vip-name" class="block text-gray-300 mb-3 text-lg">姓名</label>
+                        <input type="text" id="vip-name" class="w-full px-6 py-3 bg-secondary border border-accent/30 rounded-lg focus:outline-none focus:ring-2 focus:ring-accent text-lg transition-all">
+                    </div>
+                    <div>
+                        <label for="vip-phone" class="block text-gray-300 mb-3 text-lg">电话</label>
+                        <input type="tel" id="vip-phone" class="w-full px-6 py-3 bg-secondary border border-accent/30 rounded-lg focus:outline-none focus:ring-2 focus:ring-accent text-lg transition-all">
+                    </div>
+                    <div>
+                        <label for="vip-email" class="block text-gray-300 mb-3 text-lg">邮箱</label>
+                        <input type="email" id="vip-email" class="w-full px-6 py-3 bg-secondary border border-accent/30 rounded-lg focus:outline-none focus:ring-2 focus:ring-accent text-lg transition-all">
+                    </div>
+                    <div>
+                        <label for="vip-message" class="block text-gray-300 mb-3 text-lg">申请理由</label>
+                        <textarea id="vip-message" rows="4" class="w-full px-6 py-3 bg-secondary border border-accent/30 rounded-lg focus:outline-none focus:ring-2 focus:ring-accent text-lg transition-all"></textarea>
+                    </div>
+                    <div>
+                        <button type="submit" class="vip-button w-full text-lg">
+                            申请 VIP 资格
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+            
+            <!-- VIP展示 -->
+            <div class="mt-24 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="vip-card p-6 text-center scroll-reveal" style="transition-delay: 0.2s;">
+                    <div class="text-accent text-5xl mb-4">
+                        <i class="fa fa-user icon-gold"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3 vip-text">免费版</h4>
+                    <p class="text-gray-300 mb-4">基础服务，走读模式</p>
+                    <div class="text-3xl font-bold text-accent mb-6">¥800</div>
+                    <div class="mb-6 text-sm text-gray-400">
+                        <i class="fa fa-check text-green-500 mr-2"></i> 基础课程
+                    </div>
+                    <div class="mb-6 text-sm text-gray-400">
+                        <i class="fa fa-check text-green-500 mr-2"></i> 走读模式
+                    </div>
+                    <div class="mb-6 text-sm text-gray-400">
+                        <i class="fa fa-check text-green-500 mr-2"></i> 基础设施使用
+                    </div>
+                    <a href="#" class="vip-button">立即申请</a>
+                </div>
+                <div class="vip-card p-6 text-center scroll-reveal" style="transition-delay: 0.3s;">
+                    <div class="text-5xl mb-4">
+                        <i class="fa fa-briefcase icon-gold"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3 vip-text">专业版</h4>
+                    <p class="text-gray-300 mb-4">专业服务，住宿模式</p>
+                    <div class="text-3xl font-bold text-accent mb-6">¥1,100</div>
+                    <div class="mb-4 text-sm text-gray-400">
+                        <i class="fa fa-check text-green-500 mr-2"></i> 专业课程
+                    </div>
+                    <div class="mb-4 text-sm text-gray-400">
+                        <i class="fa fa-check text-green-500 mr-2"></i> 住宿模式
+                    </div>
+                    <div class="mb-4 text-sm text-gray-400">
+                        <i class="fa fa-check text-green-500 mr-2"></i> 专业设施使用
+                    </div>
+                    <div class="mb-6 text-sm text-gray-400">
+                        <i class="fa fa-check text-green-500 mr-2"></i> 专业指导
+                    </div>
+                    <a href="#" class="vip-button">立即申请</a>
+                </div>
+                <div class="vip-card p-6 text-center scroll-reveal" style="transition-delay: 0.4s;">
+                    <div class="text-accent text-5xl mb-4">
+                        <i class="fa fa-star icon-gold"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3 vip-text">尊享版</h4>
+                    <p class="text-gray-300 mb-4">尊享服务，住宿模式</p>
+                    <div class="text-3xl font-bold text-accent mb-6">¥5,000</div>
+                    <div class="mb-3 text-sm text-gray-400">
+                        <i class="fa fa-check text-green-500 mr-2"></i> 尊享课程
+                    </div>
+                    <div class="mb-3 text-sm text-gray-400">
+                        <i class="fa fa-check text-green-500 mr-2"></i> 住宿模式
+                    </div>
+                    <div class="mb-3 text-sm text-gray-400">
+                        <i class="fa fa-check text-green-500 mr-2"></i> 尊享设施使用
+                    </div>
+                    <div class="mb-3 text-sm text-gray-400">
+                        <i class="fa fa-check text-green-500 mr-2"></i> 专属导师
+                    </div>
+                    <div class="mb-6 text-sm text-gray-400">
+                        <i class="fa fa-check text-green-500 mr-2"></i> 优先录取
+                    </div>
+                    <a href="#" class="vip-button">立即申请</a>
+                </div>
+                <div class="vip-card p-6 text-center scroll-reveal" style="transition-delay: 0.5s;">
+                    <div class="text-5xl mb-4">
+                        <i class="fa fa-crown icon-gold"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3 vip-text">至臻版</h4>
+                    <p class="text-gray-300 mb-4">顶级服务，住宿模式</p>
+                    <div class="text-3xl font-bold text-accent mb-6">¥30,000</div>
+                    <div class="mb-2 text-sm text-gray-400">
+                        <i class="fa fa-check text-green-500 mr-2"></i> 顶级课程
+                    </div>
+                    <div class="mb-2 text-sm text-gray-400">
+                        <i class="fa fa-check text-green-500 mr-2"></i> 豪华住宿
+                    </div>
+                    <div class="mb-2 text-sm text-gray-400">
+                        <i class="fa fa-check text-green-500 mr-2"></i> 全部设施使用
+                    </div>
+                    <div class="mb-2 text-sm text-gray-400">
+                        <i class="fa fa-check text-green-500 mr-2"></i> 专属导师团队
+                    </div>
+                    <div class="mb-2 text-sm text-gray-400">
+                        <i class="fa fa-check text-green-500 mr-2"></i> 优先录取
+                    </div>
+                    <div class="mb-6 text-sm text-gray-400">
+                        <i class="fa fa-check text-green-500 mr-2"></i> 国际交流机会
+                    </div>
+                    <a href="#" class="vip-button">立即申请</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系我们 -->
+    <section id="contact" class="py-24 bg-primary">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-20 scroll-reveal">
+                <h2 class="section-title gold-text text-shadow-gold">联系我们</h2>
+                <div class="vintage-divider w-32 mx-auto mb-6"></div>
+                <p class="section-subtitle">
+                    如果您对汶城中学有任何疑问或建议，欢迎通过以下方式与我们联系。
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-16">
+                <div class="university-card vintage-border card-hover scroll-reveal animate-slide-in-left 3d-card">
+                    <h3 class="text-2xl font-semibold text-accent mb-8 font-serif gold-text">联系方式</h3>
+                    <div class="space-y-8">
+                        <div class="flex items-start scroll-reveal" style="transition-delay: 0.2s;">
+                            <div class="bg-secondary p-4 icon-container mr-6 vintage-border animate-pulse-gold">
+                                <i class="fa fa-map-marker icon-gold text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-semibold text-accent mb-3 font-serif gold-text">地址</h4>
+                                <p class="text-gray-300">
+                                    山东省泰安市新泰市新汶办事处
+                                </p>
+                            </div>
+                        </div>
+                        <div class="flex items-start scroll-reveal" style="transition-delay: 0.4s;">
+                            <div class="bg-secondary p-4 icon-container mr-6 vintage-border animate-pulse-gold">
+                                <i class="fa fa-phone icon-gold text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-semibold text-accent mb-3 font-serif gold-text">电话</h4>
+                                <p class="text-gray-300">
+                                    0538-7832145
+                                </p>
+                            </div>
+                        </div>
+                        <div class="flex items-start scroll-reveal" style="transition-delay: 0.6s;">
+                            <div class="bg-secondary p-4 icon-container mr-6 vintage-border animate-pulse-gold">
+                                <i class="fa fa-envelope icon-gold text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-semibold text-accent mb-3 font-serif gold-text">邮箱</h4>
+                                <p class="text-gray-300">
+                                    wenchengzx@163.com
+                                </p>
+                            </div>
+                        </div>
+                        <div class="flex items-start scroll-reveal" style="transition-delay: 0.8s;">
+                            <div class="bg-secondary p-4 icon-container mr-6 vintage-border animate-pulse-gold">
+                                <i class="fa fa-clock-o icon-gold text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-semibold text-accent mb-3 font-serif gold-text">工作时间</h4>
+                                <p class="text-gray-300">
+                                    周一至周五: 8:00 - 17:00
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-12 scroll-reveal" style="transition-delay: 1s;">
+                        <h3 class="text-2xl font-semibold text-accent mb-6 font-serif gold-text">关注我们</h3>
+                        <div class="flex space-x-6">
+                            <a href="#" class="bg-secondary p-4 icon-container text-accent hover:bg-accent hover:text-primary transition-colors vintage-border card-hover animate-pulse-gold" style="animation-delay: 0.2s;">
+                                <i class="fa fa-weixin icon-gold text-2xl"></i>
+                            </a>
+                            <a href="#" class="bg-secondary p-4 icon-container text-accent hover:bg-accent hover:text-primary transition-colors vintage-border card-hover animate-pulse-gold" style="animation-delay: 0.4s;">
+                                <i class="fa fa-weibo icon-gold text-2xl"></i>
+                            </a>
+                            <a href="#" class="bg-secondary p-4 icon-container text-accent hover:bg-accent hover:text-primary transition-colors vintage-border card-hover animate-pulse-gold" style="animation-delay: 0.6s;">
+                                <i class="fa fa-qq icon-gold text-2xl"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="university-card vintage-border card-hover scroll-reveal animate-slide-in-right 3d-card">
+                    <h3 class="text-2xl font-semibold text-accent mb-8 font-serif gold-text">留言咨询</h3>
+                    <form class="space-y-6">
+                        <div class="scroll-reveal" style="transition-delay: 0.2s;">
+                            <label for="name" class="block text-gray-300 mb-3 text-lg">姓名</label>
+                            <input type="text" id="name" class="w-full px-6 py-3 bg-secondary border border-accent/30 rounded-lg focus:outline-none focus:ring-2 focus:ring-accent text-lg transition-all">
+                        </div>
+                        <div class="scroll-reveal" style="transition-delay: 0.4s;">
+                            <label for="email" class="block text-gray-300 mb-3 text-lg">邮箱</label>
+                            <input type="email" id="email" class="w-full px-6 py-3 bg-secondary border border-accent/30 rounded-lg focus:outline-none focus:ring-2 focus:ring-accent text-lg transition-all">
+                        </div>
+                        <div class="scroll-reveal" style="transition-delay: 0.6s;">
+                            <label for="subject" class="block text-gray-300 mb-3 text-lg">主题</label>
+                            <input type="text" id="subject" class="w-full px-6 py-3 bg-secondary border border-accent/30 rounded-lg focus:outline-none focus:ring-2 focus:ring-accent text-lg transition-all">
+                        </div>
+                        <div class="scroll-reveal" style="transition-delay: 0.8s;">
+                            <label for="message" class="block text-gray-300 mb-3 text-lg">留言内容</label>
+                            <textarea id="message" rows="5" class="w-full px-6 py-3 bg-secondary border border-accent/30 rounded-lg focus:outline-none focus:ring-2 focus:ring-accent text-lg transition-all"></textarea>
+                        </div>
+                        <div class="scroll-reveal" style="transition-delay: 1s;">
+                            <button type="submit" class="vintage-button w-full text-lg animate-pulse-gold">
+                                提交留言
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="bg-dark text-light py-16">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12">
+                <div class="scroll-reveal" style="transition-delay: 0.2s;">
+                    <div class="flex items-center space-x-4 mb-6">
+                        <div class="bg-accent text-primary p-3 rounded-full vintage-border animate-pulse-gold">
+                            <i class="fa fa-graduation-cap text-2xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-bold font-serif gold-text">汶城中学</h3>
+                            <p class="text-xs text-accent/70 uppercase tracking-wider">WENCHENG HIGH SCHOOL</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-400">
+                        山东省规范化学校 · 省级地震科普示范学校
+                    </p>
+                </div>
+                <div class="scroll-reveal" style="transition-delay: 0.4s;">
+                    <h3 class="text-xl font-semibold mb-6 font-serif text-accent gold-text">快速链接</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#home" class="text-gray-400 hover:text-accent transition-colors">首页</a></li>
+                        <li><a href="#about" class="text-gray-400 hover:text-accent transition-colors">学校概况</a></li>
+                        <li><a href="#history" class="text-gray-400 hover:text-accent transition-colors">历史沿革</a></li>
+                        <li><a href="#campus" class="text-gray-400 hover:text-accent transition-colors">校园文化</a></li>
+                        <li><a href="#faculty" class="text-gray-400 hover:text-accent transition-colors">师资力量</a></li>
+                        <li><a href="#achievements" class="text-gray-400 hover:text-accent transition-colors">办学成果</a></li>
+                        <li><a href="#alumni" class="text-gray-400 hover:text-accent transition-colors">杰出校友</a></li>
+                        <li><a href="#news" class="text-gray-400 hover:text-accent transition-colors">新闻动态</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-accent transition-colors">联系我们</a></li>
+                    </ul>
+                </div>
+                <div class="scroll-reveal" style="transition-delay: 0.6s;">
+                    <h3 class="text-xl font-semibold mb-6 font-serif text-accent gold-text">联系方式</h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <i class="fa fa-map-marker mt-1 mr-4 icon-gold"></i>
+                            <span>山东省泰安市新泰市新汶办事处</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fa fa-phone mr-4 icon-gold"></i>
+                            <span>0538-7832145</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fa fa-envelope mr-4 icon-gold"></i>
+                            <span>wenchengzx@163.com</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fa fa-clock-o mr-4 icon-gold"></i>
+                            <span>周一至周五: 8:00 - 17:00</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="scroll-reveal" style="transition-delay: 0.8s;">
+                    <h3 class="text-xl font-semibold mb-6 font-serif text-accent gold-text">VIP专区</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#vip" class="text-gray-400 hover:text-accent transition-colors">VIP特权</a></li>
+                        <li><a href="#vip" class="text-gray-400 hover:text-accent transition-colors">申请VIP</a></li>
+                        <li><a href="#vip" class="text-gray-400 hover:text-accent transition-colors">会员等级</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-accent transition-colors">VIP服务</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-accent transition-colors">常见问题</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="vintage-divider my-12"></div>
+            <div class="text-center">
+                <p class="text-gray-500 text-sm">© 2024 汶城中学 版权所有 | 鲁ICP备12345678号</p>
+                <p class="text-gray-600 text-xs mt-2">ps:你可以告他们虚假宣传。</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // 页面加载完成后执行
+        document.addEventListener('DOMContentLoaded', function() {
+            // 显示页面
+            document.body.style.opacity = '1';
+            
+            // 移动端菜单切换
+            const menuToggle = document.getElementById('menu-toggle');
+            const mobileMenu = document.getElementById('mobile-menu');
+            
+            if (menuToggle && mobileMenu) {
+                menuToggle.addEventListener('click', function() {
+                    mobileMenu.classList.toggle('hidden');
+                });
+            }
+            
+            // 平滑滚动
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    const targetElement = document.querySelector(targetId);
+                    
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                        
+                        // 关闭移动端菜单
+                        if (mobileMenu && !mobileMenu.classList.contains('hidden')) {
+                            mobileMenu.classList.add('hidden');
+                        }
+                    }
+                });
+            });
+            
+            // 滚动显示效果
+            const scrollRevealElements = document.querySelectorAll('.scroll-reveal');
+            
+            function checkScroll() {
+                scrollRevealElements.forEach(element => {
+                    const elementTop = element.getBoundingClientRect().top;
+                    const elementVisible = 150;
+                    
+                    if (elementTop < window.innerHeight - elementVisible) {
+                        element.classList.add('active');
+                    }
+                });
+            }
+            
+            window.addEventListener('scroll', checkScroll);
+            checkScroll(); // 初始检查
+            
+            // 动态背景效果
+            createDynamicBackground();
+            
+            // 3D背景装饰
+            create3DDecorations();
+        });
+        
+        // 创建动态背景
+        function createDynamicBackground() {
+            const bgContainer = document.getElementById('dynamic-bg');
+            if (!bgContainer) return;
+            
+            // 创建粒子
+            for (let i = 0; i < 100; i++) {
+                const particle = document.createElement('div');
+                particle.className = 'absolute rounded-full bg-accent/30';
+                
+                // 随机大小
+                const size = Math.random() * 15 + 3;
+                particle.style.width = `${size}px`;
+                particle.style.height = `${size}px`;
+                
+                // 随机位置
+                particle.style.left = `${Math.random() * 100}%`;
+                particle.style.top = `${Math.random() * 100}%`;
+                
+                // 随机动画
+                const duration = Math.random() * 30 + 15;
+                const delay = Math.random() * 10;
+                const direction = Math.random() > 0.5 ? 1 : -1;
+                
+                // 随机动画类型
+                const animationType = Math.random();
+                if (animationType < 0.33) {
+                    particle.style.animation = `float ${duration}s ease-in-out infinite ${delay}s`;
+                } else if (animationType < 0.66) {
+                    particle.style.animation = `floatDiagonal ${duration}s ease-in-out infinite ${delay}s`;
+                } else {
+                    particle.style.animation = `floatCircular ${duration}s ease-in-out infinite ${delay}s`;
+                }
+                
+                bgContainer.appendChild(particle);
+            }
+            
+            // 创建光效
+            for (let i = 0; i < 10; i++) {
+                const light = document.createElement('div');
+                light.className = 'absolute rounded-full bg-accent/20 blur-xl';
+                
+                // 随机大小
+                const size = Math.random() * 100 + 50;
+                light.style.width = `${size}px`;
+                light.style.height = `${size}px`;
+                
+                // 随机位置
+                light.style.left = `${Math.random() * 100}%`;
+                light.style.top = `${Math.random() * 100}%`;
+                
+                // 随机动画
+                const duration = Math.random() * 40 + 20;
+                const delay = Math.random() * 10;
+                
+                light.style.animation = `float ${duration}s ease-in-out infinite ${delay}s`;
+                bgContainer.appendChild(light);
+            }
+            
+            // 创建流动光带
+            for (let i = 0; i < 5; i++) {
+                const lightBand = document.createElement('div');
+                lightBand.className = 'absolute h-1 bg-gradient-to-r from-transparent via-accent to-transparent';
+                
+                // 随机大小
+                const length = Math.random() * 200 + 100;
+                lightBand.style.width = `${length}px`;
+                
+                // 随机位置
+                lightBand.style.left = `${Math.random() * 100}%`;
+                lightBand.style.top = `${Math.random() * 100}%`;
+                
+                // 随机动画
+                const duration = Math.random() * 60 + 30;
+                const delay = Math.random() * 10;
+                
+                lightBand.style.animation = `flow ${duration}s linear infinite ${delay}s`;
+                bgContainer.appendChild(lightBand);
+            }
+            
+            // 添加背景渐变动画
+            bgContainer.style.background = 'radial-gradient(circle at center, rgba(212, 175, 55, 0.1) 0%, rgba(10, 10, 10, 0) 70%)';
+            bgContainer.style.animation = 'pulseGold 4s ease-in-out infinite';
+        }
+        
+        // 创建3D背景装饰
+        function create3DDecorations() {
+            const decorationsContainer = document.getElementById('3d-decorations');
+            if (!decorationsContainer) return;
+            
+            // 创建3D球体
+            for (let i = 0; i < 10; i++) {
+                const sphere = document.createElement('div');
+                sphere.className = 'absolute rounded-full border border-accent/20';
+                
+                // 随机大小
+                const size = Math.random() * 300 + 100;
+                sphere.style.width = `${size}px`;
+                sphere.style.height = `${size}px`;
+                
+                // 随机位置
+                sphere.style.left = `${Math.random() * 100}%`;
+                sphere.style.top = `${Math.random() * 100}%`;
+                
+                // 3D效果
+                sphere.style.transformStyle = 'preserve-3d';
+                sphere.style.transform = `translateZ(-${Math.random() * 500}px) rotateX(${Math.random() * 360}deg) rotateY(${Math.random() * 360}deg)`;
+                
+                // 动画
+                const duration = Math.random() * 60 + 30;
+                sphere.style.animation = `rotate3D ${duration}s linear infinite`;
+                
+                decorationsContainer.appendChild(sphere);
+            }
+            
+            // 创建3D线条
+            for (let i = 0; i < 5; i++) {
+                const line = document.createElement('div');
+                line.className = 'absolute bg-accent/10';
+                
+                // 随机长度和位置
+                const length = Math.random() * 300 + 100;
+                line.style.width = `${length}px`;
+                line.style.height = '1px';
+                line.style.left = `${Math.random() * 100}%`;
+                line.style.top = `${Math.random() * 100}%`;
+                
+                // 3D效果
+                line.style.transformStyle = 'preserve-3d';
+                line.style.transform = `translateZ(-${Math.random() * 300}px) rotateX(${Math.random() * 360}deg) rotateY(${Math.random() * 360}deg)`;
+                
+                // 动画
+                const duration = Math.random() * 40 + 20;
+                line.style.animation = `rotate3D ${duration}s linear infinite`;
+                
+                decorationsContainer.appendChild(line);
+            }
+        }
+        
+        // 添加3D旋转动画
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes rotate3D {
+                0% { transform: translateZ(-200px) rotateX(0deg) rotateY(0deg); }
+                100% { transform: translateZ(-200px) rotateX(360deg) rotateY(360deg); }
+            }
+            
+            /* 增强3D卡片效果 */
+            .3d-card {
+                transform-style: preserve-3d;
+                transition: transform 0.6s ease, box-shadow 0.6s ease;
+            }
+            
+            .3d-card:hover {
+                transform: perspective(1000px) rotateY(8deg) rotateX(5deg) translateY(-15px);
+                box-shadow: 0 20px 40px rgba(212, 175, 55, 0.2);
+            }
+            
+            /* 增强滚动效果 */
+            .scroll-reveal {
+                opacity: 0;
+                transform: translateY(30px) translateZ(0);
+                transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+            }
+            
+            .scroll-reveal.active {
+                opacity: 1;
+                transform: translateY(0) translateZ(0);
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+</body>
+</html>
